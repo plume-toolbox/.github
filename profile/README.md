@@ -45,8 +45,9 @@ PLUME installs in a few minutes, at any stage of your Unity project.
   </picture>
 </p>
 
-<details>
-<summary><b>Cite PLUME</b></summary>
+## Cite PLUME
+
+If PLUME helps your research, please cite our paper:
 
 > Charles Javerliat, Sophie Villenave, Pierre Raimbaud, Guillaume Lavoué. *PLUME: Record, Replay, Analyze and Share User Behavior in 6DoF XR Experiences.* IEEE Transactions on Visualization and Computer Graphics, 30(5), 2024. [doi:10.1109/TVCG.2024.3372107](https://doi.org/10.1109/TVCG.2024.3372107)
 
@@ -64,8 +65,6 @@ PLUME installs in a few minutes, at any stage of your Unity project.
   note    = {Conference Name: IEEE Conference on Virtual Reality and 3D User Interfaces},
 }
 ```
-
-</details>
 
 ## Supported by
 
