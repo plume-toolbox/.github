@@ -25,41 +25,38 @@ An open-source toolbox for XR research. Record the virtual environment, user beh
 
 ## One pipeline, three tools
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/liris-xr/PLUME-Recorder">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_recorder_dark.png">
-          <img alt="PLUME Recorder" src="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_recorder_light.png" height="36">
-        </picture>
-      </a>
-    </td>
-    <td><b>1 · Record.</b> Add the Recorder to any Unity application to capture the virtual environment, user behavior and physiological signals in sync.</td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/liris-xr/PLUME-Viewer">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_viewer_dark.png">
-          <img alt="PLUME Viewer" src="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_viewer_light.png" height="36">
-        </picture>
-      </a>
-    </td>
-    <td><b>2 · Replay.</b> Step back into any recorded session and analyze it in-situ: trajectories, position and eye-gaze heatmaps, highlighted interactions.</td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/liris-xr/PLUME-Python">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_python_dark.png">
-          <img alt="PLUME Python" src="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_python_light.png" height="36">
-        </picture>
-      </a>
-    </td>
-    <td><b>3 · Analyze.</b> Load records in Python for ex-situ analysis across sessions and participants.</td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/liris-xr/PLUME-Recorder">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_recorder_dark.png">
+    <img alt="PLUME Recorder" src="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_recorder_light.png" width="150">
+  </picture>
+  </a>
+  <br>
+  <b>1 · Record.</b> Add the Recorder to any Unity application to capture the virtual environment, user behavior and physiological signals in sync.
+</p>
+
+<p>
+  <a href="https://github.com/liris-xr/PLUME-Viewer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_viewer_dark.png">
+    <img alt="PLUME Viewer" src="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_viewer_light.png" width="150">
+  </picture>
+  </a>
+  <br>
+  <b>2 · Replay.</b> Step back into any recorded session and analyze it in-situ: trajectories, position and eye-gaze heatmaps, highlighted interactions.
+</p>
+
+<p>
+  <a href="https://github.com/liris-xr/PLUME-Python">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_python_dark.png">
+    <img alt="PLUME Python" src="https://raw.githubusercontent.com/plume-toolbox/.github/main/profile/assets/plume_python_light.png" width="150">
+  </picture>
+  </a>
+  <br>
+  <b>3 · Analyze.</b> Load records in Python for ex-situ analysis across sessions and participants.
+</p>
 
 ## Why PLUME
 
